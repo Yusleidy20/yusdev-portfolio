@@ -93,7 +93,7 @@ export const projects = [
     problem: 'Centralizar la gestión de lancheros, embarcaciones, documentos, zonas, viajes y solicitudes de transporte.',
     contribution: 'Desarrollo backend, endpoints administrativos y públicos, autenticación y autorización JWT, validación documental.',
     technicalFocus: 'Servicios con Spring Boot y control de acceso mediante autenticación y autorización JWT.',
-    technologies: ['Java', 'Spring Boot', 'JWT'], screenshot: '/images/nautiflow.png', repository: '', demo: '',
+    technologies: ['Java', 'Spring Boot', 'JWT'], screenshot: '/images/nautiflow.png', repository: '', demo: 'https://nautiflow.netlify.app/',
   },
 ]
 
