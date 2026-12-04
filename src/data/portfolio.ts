@@ -82,6 +82,13 @@ export const projects = [
     technologies: ['Java', 'Spring Boot', 'React', 'TypeScript', 'JWT'], screenshot: '/images/skillup-workspace.png', repository: '', demo: 'https://skillup-workspace.netlify.app/',
   },
   {
+    number: '03', name: 'Lexoria Legal Partners', category: 'Sitio web corporativo', tone: 'blue',
+    problem: 'Presentar los servicios y el equipo de una firma legal con una imagen profesional y una navegación clara.',
+    contribution: 'Desarrollo de una experiencia web corporativa para comunicar las áreas de práctica y facilitar el contacto con clientes.',
+    technicalFocus: 'Sitio web informativo con diseño adaptable y llamados a la acción para agendar consultas.',
+    technologies: ['Diseño web', 'Desarrollo frontend', 'Responsive'], screenshot: 'https://image.thum.io/get/width/1200/crop/800/https://lexoria-legal-partners.netlify.app/', repository: '', demo: 'https://lexoria-legal-partners.netlify.app/',
+  },
+  {
     number: '02', name: 'NautiFlow', category: 'Gestión de transporte marítimo', tone: 'blue',
     problem: 'Centralizar la gestión de lancheros, embarcaciones, documentos, zonas, viajes y solicitudes de transporte.',
     contribution: 'Desarrollo backend, endpoints administrativos y públicos, autenticación y autorización JWT, validación documental.',
